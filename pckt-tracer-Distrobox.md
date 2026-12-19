@@ -6,6 +6,7 @@ bash
    distrobox enter packettracer   
    distrobox create --name ubuntu24 --image ubuntu:24.04   
    distrobox enter ubuntu24    
+bash
    
 
 1. Download Cisco Packet Tracer
@@ -280,6 +281,14 @@ Complete installation commands (quick reference)
 For future reference, these are the main installation commands in order.
 
 bash
+
+
+bash   
+distrobox-export --app packettracer   
+#Application packettracer successfully exported.   
+#OK!   
+#packettracer will appear in your applications list in a few seconds.   
+bash   
 
 
 # 1. Enter Ubuntu Distrobox
