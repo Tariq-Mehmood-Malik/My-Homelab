@@ -1,11 +1,11 @@
 # Install Distro Box
 
-bash
-   sudo dnf install distrobox podman
-   distrobox create --name packettracer --image ubuntu:24.04
-   distrobox enter packettracer
-   distrobox create --name ubuntu24 --image ubuntu:24.04
-   distrobox enter ubuntu24 
+bash   
+   sudo dnf install distrobox podman   
+   distrobox create --name packettracer --image ubuntu:24.04   
+   distrobox enter packettracer   
+   distrobox create --name ubuntu24 --image ubuntu:24.04   
+   distrobox enter ubuntu24    
    
 
 1. Download Cisco Packet Tracer
