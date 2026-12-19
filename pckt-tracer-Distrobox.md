@@ -1,8 +1,12 @@
-You're welcome! 😊 We successfully worked through installing Cisco Packet Tracer 9.2.0 inside an Ubuntu 24.04 Distrobox container on Fedora, resolving missing dependencies, and configuring browser integration with Brave.
+# Install Distro Box
 
-Here is the complete process documented from beginning to end.
-
-Cisco Packet Tracer 9.2.0 on Fedora using Distrobox
+bash
+   sudo dnf install distrobox podman
+   distrobox create --name packettracer --image ubuntu:24.04
+   distrobox enter packettracer
+   distrobox create --name ubuntu24 --image ubuntu:24.04
+   distrobox enter ubuntu24 
+   
 
 1. Download Cisco Packet Tracer
 
